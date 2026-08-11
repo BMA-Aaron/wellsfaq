@@ -1,0 +1,448 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wells & Wells Construction VPN Client Fix</title>
+    <style>
+        body {
+            font-size: 11pt;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.4;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #2c3e50;
+            background-color: #ecf0f1;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .contact-box {
+            background-color: #e8f5e8;
+            border: 2px solid #27ae60;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .troubleshoot-item {
+            background-color: #f8f9fa;
+            border-left: 4px solid #e74c3c;
+            padding: 10px 15px;
+            margin: 10px 0;
+        }
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .image-caption {
+            font-style: italic;
+            color: #6c757d;
+            margin-top: 10px;
+            font-size: 10pt;
+        }
+        .image-placeholder {
+            background-color: #e3f2fd;
+            border: 2px solid #2196f3;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            border-radius: 8px;
+            color: #1565c0;
+            font-weight: bold;
+        }
+        ol, ul {
+            padding-left: 25px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .download-link {
+            background-color: #3498db;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        .download-link:hover {
+            background-color: #2980b9;
+        }
+        code {
+            background-color: #f1f2f6;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 10pt;
+        }
+        .step-number {
+            background-color: #3498db;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .instruction-note {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Wells & Wells Construction VPN Client Fix</h1>
+        <h2>Installation Guide - Post Power Cutover Update</h2>
+
+        <hr>
+
+        <h2>Context</h2>
+        <p>Following our recent planned power cutover, Comcast Business updated our static IP address assignment, which has disrupted VPN client connections. You may have experienced error messages stating that the server/service could not be reached. This automated fix will update your VPN client with the correct server information and security settings.</p>
+
+        <hr>
+
+        <h2>Role & Expertise Required</h2>
+        <p>This guide is designed for all Wells & Wells Construction employees who use VPN connections for remote work. No technical expertise is required - simply follow each step carefully in the exact order presented.</p>
+
+        <hr>
+
+        <h2>Action Steps</h2>
+
+        <h3><span class="step-number">1</span>Download the Fix Package</h3>
+        <ol>
+            <li>Click this link to access the fix file: <a href="https://bmaccess-my.sharepoint.com/:u:/p/support/EXXnjnzrNmRJgt8evTtwBqYB4RZWSD4KQLvaOGYGPfyUzA?e=b2vODb" class="download-link" target="_blank">wells-vpnfix.zip Download</a></li>
+            <li>In your browser, click the <strong>Download</strong> button (circled in red in the image below)</li>
+            <li>The file <code>wells-vpnfix.zip</code> will download to your Downloads folder</li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image3.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 3: Click the Download button (circled in red) to save the file</em><br>
+        </div>
+
+        <h3><span class="step-number">2</span>Extract (Unzip) the Files</h3>
+        <h4>Option A: Using Windows File Explorer</h4>
+        <ol>
+            <li>Navigate to your Downloads folder where <code>wells-vpnfix.zip</code> was saved</li>
+            <li>Right-click on the <code>wells-vpnfix.zip</code> file</li>
+            <li>Select <strong>"Extract All..."</strong> from the context menu (circled in red)</li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image2.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 2: Right-click the zip file and select 'Extract All...' (highlighted in red)</em>
+        </div>
+
+        <ol start="4">
+            <li>In the extraction dialog, choose your destination folder (default is fine)</li>
+            <li>Click the <strong>"Extract"</strong> button</li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image1.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 1: Click 'Extract' to unzip the files to your chosen destination</em>
+        </div>
+
+        <ol start="6">
+            <li>A new folder called <code>wells-vpnfix</code> will be created containing two files</li>
+        </ol>
+
+        <h4>Option B: Using Windows Built-in Extraction</h4>
+        <ol>
+            <li>Double-click the <code>wells-vpnfix.zip</code> file to open it</li>
+            <li>Click <strong>"Extract all"</strong> button at the top of the window (circled in red)</li>
+            <li>Choose your extraction location and click <strong>"Extract"</strong></li>
+        </ol>
+
+        <h3><span class="step-number">3</span>Locate the Batch File</h3>
+        <ol>
+            <li>Open the extracted <code>wells-vpnfix</code> folder</li>
+            <li>You should see two files:
+                <ul>
+                    <li><code>wells-vpnfix</code> (Windows Batch File - this is what we need)</li>
+                    <li><code>wells-vpnfix</code> (Windows PowerShell file)</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image4.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 4: Extracted folder contents showing the wells-vpnfix files</em>
+        </div>
+
+        <div class="image-placeholder">
+            <strong><img src="Image5.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 5: Look for the file marked as 'Windows Batch File' (highlighted)</em>
+        </div>
+
+        <h3><span class="step-number">4</span>Run the VPN Fix (CRITICAL STEP)</h3>
+        <div class="warning">
+            <strong>⚠️ IMPORTANT</strong>: The fix must be run with Administrator privileges to modify system VPN settings.
+        </div>
+
+        <ol>
+            <li><strong>Right-click</strong> on the file labeled <code>wells-vpnfix</code> that shows as "Windows Batch File"</li>
+            <li>Select <strong>"Run as administrator"</strong> from the context menu</li>
+            <li>Windows will display a <strong>User Account Control</strong> dialog asking: <em>"Do you want to allow this app to make changes to your device?"</em>
+                <ul><li>Verified publisher: Microsoft Windows</li></ul>
+            </li>
+            <li>Click <strong>"Yes"</strong> to proceed (circled in red)</li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image7.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 7: Click 'Yes' to allow administrator access (highlighted in red)</em>
+        </div>
+
+        <h3><span class="step-number">5</span>Handle Windows Security Warning (If Prompted)</h3>
+        <p>If Windows Defender SmartScreen appears with a blue warning screen:</p>
+        <ol>
+            <li>The warning will show: <em>"Microsoft Defender SmartScreen prevented an unrecognized app from starting"</em>
+                <ul>
+                    <li>App: wells-vpnfix.bat</li>
+                    <li>Publisher: Unknown publisher</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image8.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 8: Windows security warning - click 'Run anyway' to proceed</em>
+        </div>
+
+        <ol start="2">
+            <li>Click <strong>"More info"</strong> (circled in red) to expand options</li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image9.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 9: Click 'More info' (circled) to reveal the 'Run anyway' option</em>
+        </div>
+
+        <ol start="3">
+            <li>Click <strong>"Run anyway"</strong> button that appears</li>
+            <li>You may see the User Account Control dialog again - click <strong>"Yes"</strong></li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image10.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 10: Second permission prompt - click 'Yes' to continue</em>
+        </div>
+
+        <h3><span class="step-number">6</span>Monitor the Fix Process</h3>
+        <ol>
+            <li>A black Command Prompt window will open automatically</li>
+            <li>You'll see text messages indicating the VPN update progress:
+                <ul>
+                    <li>WARNING about encryption levels</li>
+                    <li>"Updated VPN: WELLS VPN -> [new IP address]"</li>
+                    <li>"Patched PBK at [file location] for: WELLS VPN"</li>
+                    <li>"Press any key to continue..."</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="image-placeholder">
+            <strong><img src="Image6.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"></strong><br>
+            <em>Figure 6: Command window showing VPN update progress and completion message</em>
+        </div>
+
+        <ol start="3">
+            <li><strong>Press any key</strong> when prompted to close the window</li>
+        </ol>
+
+        <h3><span class="step-number">7</span>Verify VPN Connection</h3>
+        <ol>
+            <li>Try connecting to your VPN using your normal method</li>
+            <li>The connection should now work properly with the updated server settings</li>
+            <li>If you continue to experience issues, contact IT Support immediately</li>
+        </ol>
+
+        <hr>
+
+        <div class="instruction-note">
+            <strong>Quick Image Setup Instructions:</strong><br>
+            Aaron, to add your screenshots to this guide:
+            <ol style="margin-top: 10px;">
+                <li><strong>Save this HTML file</strong> to your computer as "vpn-guide.html"</li>
+                <li><strong>Save your 10 screenshots</strong> in the same folder as: image1.jpg, image2.jpg, image3.jpg, etc.</li>
+                <li><strong>Replace each placeholder</strong> that says "IMAGE X GOES HERE" with:<br>
+                    <code>&lt;img src="imageX.jpg" style="max-width: 100%; border: 1px solid #ddd; border-radius: 4px;"&gt;</code></li>
+                <li><strong>Upload both the HTML file and images</strong> to your web server</li>
+            </ol>
+            <p><strong>Alternative:</strong> Use a free service like <a href="https://netlify.com" target="_blank">Netlify</a> - just drag and drop your folder and get an instant website link!</p>
+        </div>
+
+        <hr>
+
+        <h2>Format Specifications</h2>
+        <ul>
+            <li><strong>File Type</strong>: Windows Batch (.bat) file with PowerShell components</li>
+            <li><strong>Execution Method</strong>: Run as Administrator (elevated privileges required)</li>
+            <li><strong>Compatibility</strong>: Windows 10/11 systems with existing WELLS VPN profiles</li>
+            <li><strong>Processing Time</strong>: Approximately 30-60 seconds</li>
+            <li><strong>User Interaction</strong>: Minimal (one keypress to close completion window)</li>
+        </ul>
+
+        <hr>
+
+        <h2>Troubleshooting Common Issues</h2>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: "Access Denied" or "Permission Error"</h4>
+            <p><strong>Solution</strong>: Ensure you're running the batch file "as administrator"</p>
+            <ul>
+                <li>Right-click the file and select "Run as administrator" (don't double-click)</li>
+                <li>Always click "Yes" when Windows asks for permission</li>
+            </ul>
+        </div>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: "File Not Found" or "Could Not Locate VPN Profile"</h4>
+            <p><strong>Possible Causes</strong>:</p>
+            <ul>
+                <li>Your VPN connection might be named differently than "WELLS VPN"</li>
+                <li>You may not have an existing VPN profile set up</li>
+            </ul>
+            <p><strong>Solution</strong>: Text Aaron (see contact info below) with your laptop information</p>
+        </div>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: Multiple Security Warnings Appear</h4>
+            <p><strong>Solution</strong>: This is normal for batch files. Follow these responses:</p>
+            <ul>
+                <li>User Account Control → Click "Yes"</li>
+                <li>Windows Defender SmartScreen → Click "More info" then "Run anyway"</li>
+                <li>Any additional prompts → Click "Yes" or "Allow"</li>
+            </ul>
+        </div>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: Command Window Closes Immediately</h4>
+            <p><strong>Possible Causes</strong>:</p>
+            <ul>
+                <li>File didn't run with administrator privileges</li>
+                <li>Windows blocked execution</li>
+            </ul>
+            <p><strong>Solution</strong>:</p>
+            <ol>
+                <li>Try right-clicking and "Run as administrator" again</li>
+                <li>If problem persists, restart your computer and try again</li>
+                <li>Contact Aaron if issue continues</li>
+            </ol>
+        </div>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: VPN Still Won't Connect After Running Fix</h4>
+            <p><strong>Possible Causes</strong>:</p>
+            <ul>
+                <li>Network connectivity issues</li>
+                <li>Additional VPN client problems</li>
+                <li>Firewall blocking connection</li>
+            </ul>
+            <p><strong>Solution</strong>:</p>
+            <ol>
+                <li>Restart your computer</li>
+                <li>Try connecting to VPN again</li>
+                <li>If still not working, contact Aaron immediately</li>
+            </ol>
+        </div>
+
+        <div class="troubleshoot-item">
+            <h4>Problem: Can't Find or Extract the Zip File</h4>
+            <p><strong>Solution</strong>:</p>
+            <ol>
+                <li>Check your Downloads folder (usually C:\Users\[YourName]\Downloads)</li>
+                <li>Look for "wells-vpnfix.zip"</li>
+                <li>If using Chrome, check the download bar at bottom of browser</li>
+                <li>Try downloading again if file appears corrupted</li>
+            </ol>
+        </div>
+
+        <hr>
+
+        <h2>IT Support Contact</h2>
+
+        <div class="contact-box">
+            <p><strong>Having Issues?</strong> Text Aaron directly for immediate assistance:</p>
+
+            <p><strong>Text: 217.637.0148</strong></p>
+
+            <p><strong>Please include in your message:</strong></p>
+            <ul>
+                <li>Your full name</li>
+                <li>Your laptop number (usually found on a sticker on your laptop)</li>
+                <li>Brief description of the problem you're experiencing</li>
+            </ul>
+
+            <p><em>Example text: "Hi Aaron, this is John Smith with Laptop #1234. The VPN fix isn't working and I'm getting an access denied error."</em></p>
+
+            <p><strong>Response Time</strong>: Aaron will respond during business hours within the hour.</p>
+        </div>
+
+        <hr>
+
+        <h2>Target Audience Considerations</h2>
+        <p>This guide addresses users with limited technical experience by:</p>
+        <ul>
+            <li>Providing visual reference points (circled elements in screenshots)</li>
+            <li>Using simple, non-technical language</li>
+            <li>Explaining each security prompt they'll encounter</li>
+            <li>Offering alternative methods for file extraction</li>
+            <li>Clearly identifying which files to use when multiple options exist</li>
+        </ul>
+
+        <hr>
+
+        <p><em>This fix addresses the static IP change implemented by Comcast Business following our power cutover event. The script automatically updates your VPN client configuration with the correct server address and security protocols.</em></p>
+    </div>
+</body>
+</html>
